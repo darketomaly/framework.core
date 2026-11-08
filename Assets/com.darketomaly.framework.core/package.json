@@ -1,6 +1,6 @@
 {
   "name": "com.darketomaly.framework.core",
-  "version": "0.0.37",
+  "version": "0.0.38",
   "displayName": "Framework Core",
   "description": "Core containing extensions and code utility.",
   "unity": "2019.1",
